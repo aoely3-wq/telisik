@@ -1,0 +1,4 @@
+{
+  "functions": { "api/bangun.js": { "maxDuration": 60 } },
+  "crons": [{ "path": "/api/bangun", "schedule": "0 1 * * 1-5" }]
+}
